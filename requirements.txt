@@ -13,3 +13,8 @@ uvicorn
 ipykernel
 
 python-dotenv
+huggingface_hub
+langchain-hub
+langchain-huggingface
+
+
